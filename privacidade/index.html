@@ -23,25 +23,36 @@
 <body>
 <main>
 <h1>Política de privacidade do app Na Casa</h1>
-<p class="data">Vigente desde 18 de dezembro de 2026</p>
+<p class="data">Vigente desde 21 de dezembro de 2026</p>
 
 <p>O Na Casa é um app para acompanhar os participantes de um programa de TV e receber avisos sobre o que acontece com eles. Esta política explica quais informações o app usa, para quê e quais são os seus direitos, de acordo com a Lei Geral de Proteção de Dados (Lei 13.709/2018, LGPD).</p>
-<p>Em resumo: <strong>o app não pede cadastro, nome, e-mail, telefone, contatos nem localização exata</strong>. As suas escolhas ficam no seu aparelho. Os anúncios são exibidos pelo Google AdMob, que usa informações do aparelho, como o ID de publicidade.</p>
+<p>Em resumo: <strong>o app não pede cadastro, nome, e-mail, telefone, contatos nem localização exata</strong>. As suas escolhas ficam no seu aparelho e não são enviadas ao nosso servidor. Para as notificações chegarem, o app usa o Firebase, serviço do Google, que recebe um identificador da instalação do app e os assuntos que você acompanha. Os anúncios são exibidos pelo Google AdMob, que usa informações do aparelho, como o ID de publicidade.</p>
 
-<h2>1. O que fica só no seu aparelho</h2>
-<p>As suas escolhas ficam guardadas apenas no seu celular ou tablet e não são enviadas a nós:</p>
+<h2>1. O que fica no seu aparelho</h2>
+<p>O app guarda no seu celular ou tablet, sem enviar ao nosso servidor:</p>
 <ul>
-  <li>quais participantes você segue e os tipos de notificação escolhidos;</li>
+  <li>quais participantes você segue e os tipos de notificação escolhidos (para as notificações chegarem, uma parte disso também vai para o Firebase, do Google, como explicado no item 3);</li>
   <li>os períodos em que o app fica silenciado, o tema claro ou escuro e se você já viu o tutorial;</li>
   <li>os participantes e itens dos feeds já baixados, para o app funcionar sem internet.</li>
 </ul>
-<p>As notificações são criadas pelo próprio app, no aparelho. Esses dados são apagados quando você desinstala o app ou limpa os dados dele nas configurações do aparelho.</p>
+<p>Esses dados são apagados do aparelho quando você desinstala o app ou limpa os dados dele nas configurações do aparelho.</p>
 
 <h2>2. O que o app envia ao nosso servidor</h2>
 <p>Para buscar os participantes, os itens dos feeds e a lista de eliminados, o app faz pedidos ao servidor do Na Casa, sempre com conexão criptografada (HTTPS). Esses pedidos informam apenas quais itens o app já tem, para o servidor mandar só o que falta. Eles não levam nenhuma informação sobre você nem um identificador do aparelho.</p>
 <p>Como em qualquer acesso à internet, o servidor recebe o endereço IP da conexão. Ele usa esse endereço apenas para limitar o excesso de pedidos e proteger o serviço contra abusos. O endereço fica guardado só na memória do servidor, por alguns minutos, e é registrado em um log técnico apenas quando o limite de pedidos é ultrapassado. Esse log é usado só para segurança e nunca é vendido nem compartilhado.</p>
 
-<h2>3. Anúncios (Google AdMob)</h2>
+<h2>3. Notificações (Firebase, do Google)</h2>
+<p>Quando algo acontece com um participante, o nosso servidor envia o aviso pelo Firebase Cloud Messaging, serviço do Google. Para o aviso chegar ao seu aparelho, o Firebase recebe:</p>
+<ul>
+  <li>um identificador gerado para a instalação do app, que serve para saber a quais aparelhos entregar os avisos e não contém o seu nome nem outro dado de cadastro;</li>
+  <li>os assuntos em que o app se inscreve: os participantes que você segue, com os tipos de notificação marcados, e as atualizações do jogo, se estiverem ligadas;</li>
+  <li>informações técnicas, como a versão do app, a versão do sistema e o modelo do aparelho.</li>
+</ul>
+<p>O nosso servidor envia cada aviso para um assunto, e não para uma pessoa: ele não recebe esse identificador nem fica sabendo quem segue cada participante. Os períodos de silêncio não são enviados: é o próprio app, no aparelho, que decide se mostra o aviso.</p>
+<p>Ao abrir o app pela primeira vez, os participantes já vêm seguidos e as atualizações do jogo já vêm ligadas. Quando você deixa de seguir um participante, desmarca um tipo de notificação ou desliga as atualizações do jogo, o app cancela a inscrição naquele assunto. Bloquear as notificações nas configurações do aparelho impede que os avisos apareçam, mas não cancela as inscrições.</p>
+<p>Essas informações são tratadas pelo Google conforme a página <a href="https://firebase.google.com/support/privacy?hl=pt-BR">Privacidade e segurança no Firebase</a>.</p>
+
+<h2>4. Anúncios (Google AdMob)</h2>
 <p>O app é gratuito e exibe anúncios do Google AdMob, serviço do Google. Para mostrar os anúncios, medir o desempenho deles e evitar fraudes, o AdMob coleta diretamente do seu aparelho, entre outras, estas informações:</p>
 <ul>
   <li>o ID de publicidade do aparelho e outros identificadores do app e do aparelho;</li>
@@ -52,38 +63,40 @@
 <p>Essas informações são tratadas pelo Google conforme a política dele: <a href="https://policies.google.com/technologies/partner-sites?hl=pt-BR">Como o Google usa informações de sites ou apps que usam os nossos serviços</a> e <a href="https://policies.google.com/privacy?hl=pt-BR">Política de Privacidade do Google</a>. Nós não recebemos esses dados de forma que identifique você.</p>
 <p>Você pode limitar os anúncios personalizados ou apagar o ID de publicidade no Android em <strong>Configurações › Google › Anúncios</strong> (o caminho pode variar conforme o aparelho). Com isso, você continua vendo anúncios, mas eles deixam de ser escolhidos pelos seus interesses.</p>
 
-<h2>4. Por que usamos essas informações (bases legais)</h2>
+<h2>5. Por que usamos essas informações (bases legais)</h2>
 <table>
   <tr><th>Informação</th><th>Finalidade</th><th>Base legal (LGPD)</th></tr>
   <tr><td>Preferências no aparelho</td><td>Fazer o app funcionar como você escolheu</td><td>Execução do serviço que você pediu ao instalar e usar o app (art. 7º, V)</td></tr>
   <tr><td>Endereço IP no servidor</td><td>Segurança e proteção contra abusos</td><td>Legítimo interesse (art. 7º, IX)</td></tr>
+  <tr><td>Identificador da instalação e assuntos inscritos no Firebase</td><td>Entregar as notificações dos participantes que você segue</td><td>Execução do serviço que você pediu ao instalar e usar o app (art. 7º, V)</td></tr>
   <tr><td>Dados coletados pelo AdMob</td><td>Exibir anúncios que mantêm o app gratuito, medir e evitar fraudes</td><td>Legítimo interesse (art. 7º, IX); os anúncios personalizados podem ser limitados como explicado acima</td></tr>
 </table>
 
-<h2>5. Compartilhamento</h2>
-<p>Não vendemos dados. Os únicos terceiros envolvidos são o Google, que fornece os anúncios (AdMob) e distribui o app pela Google Play, e os serviços de infraestrutura que mantêm o servidor no ar. Podemos fornecer informações a autoridades quando a lei exigir.</p>
+<h2>6. Compartilhamento</h2>
+<p>Não vendemos dados. Os únicos terceiros envolvidos são o Google, que entrega as notificações (Firebase), fornece os anúncios (AdMob) e distribui o app pela Google Play, e os serviços de infraestrutura que mantêm o servidor no ar. Podemos fornecer informações a autoridades quando a lei exigir.</p>
 
-<h2>6. Por quanto tempo guardamos</h2>
+<h2>7. Por quanto tempo guardamos</h2>
 <ul>
   <li>Preferências e conteúdo baixado: no seu aparelho, até você desinstalar o app ou limpar os dados dele.</li>
   <li>Endereço IP para o limite de pedidos: alguns minutos, só na memória do servidor.</li>
   <li>Registros de segurança: apenas pelo tempo necessário para investigar abusos.</li>
+  <li>Identificador da instalação e assuntos inscritos no Firebase: cada assunto, até o app cancelar a inscrição nele; o identificador, conforme as regras de retenção do Google.</li>
   <li>Dados do AdMob: conforme as regras de retenção do Google.</li>
 </ul>
 
-<h2>7. Crianças</h2>
+<h2>8. Crianças</h2>
 <p>O app não é direcionado a crianças menores de 13 anos e não coleta intencionalmente dados delas.</p>
 
-<h2>8. Seus direitos</h2>
-<p>Pela LGPD, você pode pedir confirmação de que tratamos dados seus, acesso, correção, eliminação, informações sobre compartilhamento e revisão de decisões, entre outros direitos. Como o app não tem cadastro e as suas escolhas ficam no seu aparelho, a maior parte desses dados está sob o seu controle: basta limpar os dados do app ou desinstalá-lo. Para o ID de publicidade, use as configurações do Google descritas no item 3. Para qualquer outro pedido, escreva para o contato abaixo.</p>
+<h2>9. Seus direitos</h2>
+<p>Pela LGPD, você pode pedir confirmação de que tratamos dados seus, acesso, correção, eliminação, informações sobre compartilhamento e revisão de decisões, entre outros direitos. Como o app não tem cadastro e as suas escolhas ficam no seu aparelho, a maior parte desses dados está sob o seu controle: basta limpar os dados do app ou desinstalá-lo. Para as inscrições das notificações, use as opções do app descritas no item 3. Para o ID de publicidade, use as configurações do Google descritas no item 4. Para qualquer outro pedido, escreva para o contato abaixo.</p>
 
-<h2>9. Segurança</h2>
+<h2>10. Segurança</h2>
 <p>A comunicação entre o app e o servidor é criptografada, e o servidor só aceita pedidos feitos pelo app. Nenhum sistema é totalmente imune a falhas; se acontecer um incidente que possa trazer risco a você, avisaremos e comunicaremos a Autoridade Nacional de Proteção de Dados (ANPD), como a lei pede.</p>
 
-<h2>10. Mudanças nesta política</h2>
-<p>Esta política pode mudar quando o app ganhar funções novas (por exemplo, compras ou notificações enviadas pelo servidor). A versão atual fica sempre nesta página, com a data no topo.</p>
+<h2>11. Mudanças nesta política</h2>
+<p>Esta política pode mudar quando o app ganhar funções novas (por exemplo, compras). A versão atual fica sempre nesta página, com a data no topo.</p>
 
-<h2>11. Contato</h2>
+<h2>12. Contato</h2>
 <p>Dúvidas, pedidos sobre seus dados ou reclamações: <a href="mailto:nacasa.contato@outlook.com">nacasa.contato@outlook.com</a>.</p>
 </main>
 </body>
